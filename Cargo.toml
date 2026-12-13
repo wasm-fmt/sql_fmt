@@ -9,7 +9,7 @@ keywords   = ["wasm", "sql", "formatter"]
 license    = "MIT OR Apache-2.0"
 readme     = "README.md"
 repository = "https://github.com/wasm-fmt/sql_fmt"
-version    = "0.2.2"
+version    = "0.3.0"
 
 [dependencies]
 bridge     = { package = "wasm-fmt-fdk", version = "=0.2.1" }
