@@ -2,8 +2,7 @@ import { defineBindings } from "@wasm-fmt/bindgen";
 
 export default defineBindings({
 	name: "sql_fmt",
-	wasm: "target/wasm32-unknown-unknown/release/sql_fmt.wasm",
-	wasmFile: "sql_fmt_bg.wasm",
+	wasm: "target/sql_fmt_bg.wasm",
 	adapter: "bindings/sql_fmt_binding.js",
 	types: {
 		main: "bindings/sql_fmt.d.ts",

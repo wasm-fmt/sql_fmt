@@ -7,7 +7,8 @@
 		"./esm": "./sql_fmt_esm.js",
 		"./node": "./sql_fmt_node.js",
 		"./bundler": "./sql_fmt.js",
-		"./web": "./sql_fmt_web.js"
+		"./web": "./sql_fmt_web.js",
+		"./factory": "./sql_fmt_factory.js"
 	},
 	"publish": {
 		"include": [

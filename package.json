@@ -24,10 +24,10 @@
 		"formatter"
 	],
 	"dependencies": {
-		"@wasm-fmt/runtime": "0.1.0"
+		"@wasm-fmt/runtime": "0.2.1"
 	},
 	"devDependencies": {
-		"@wasm-fmt/bindgen": "0.1.0"
+		"@wasm-fmt/bindgen": "0.2.1"
 	},
 	"scripts": {
 		"build:bindings": "wasm-fmt-bindgen"
@@ -65,7 +65,12 @@
 			"types": "./sql_fmt_vite.d.ts",
 			"default": "./sql_fmt_vite.js"
 		},
+		"./factory": {
+			"types": "./sql_fmt_factory.d.ts",
+			"default": "./sql_fmt_factory.js"
+		},
 		"./wasm": "./sql_fmt_bg.wasm",
+		"./component": "./sql_fmt.component.wasm",
 		"./package.json": "./package.json",
 		"./*": "./*"
 	},
